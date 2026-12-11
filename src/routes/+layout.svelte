@@ -11,6 +11,7 @@
 
 	import Footer from '$lib/components/Footer.svelte';
 	import Nav from '$lib/components/Nav.svelte';
+	import DonationNotice from '$lib/components/DonationNotice.svelte';
 
 	let { children }: { children: Snippet } = $props();
 
@@ -62,3 +63,5 @@
 
 <!-- Footer with improved positioning -->
 <Footer />
+
+<DonationNotice />
