@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#255c3a"/><stop offset="1" stop-color="#072813"/></linearGradient></defs>
+<rect width="1024" height="1024" fill="url(#bg)"/><g transform="translate(512 512) scale(1.8814) translate(-11.5 4.5)"><defs><linearGradient id="sn" gradientUnits="userSpaceOnUse" x1="0" y1="130" x2="0" y2="-120"><stop offset="0" stop-color="#1c8a44"/><stop offset="1" stop-color="#6ff09a"/></linearGradient></defs>
+    <polyline points="-150,120 90,120 90,10 -90,10 -90,-110 70,-110" fill="none" stroke="url(#sn)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="-124" r="8" fill="#052e16"/><circle cx="76" cy="-96" r="8" fill="#052e16"/>
+    <circle cx="172" cy="-106" r="30" fill="#ff6b6b"/><path d="M172-134q4-22 26-24q-2 22-26 24z" fill="#6ff09a"/></g></svg>
