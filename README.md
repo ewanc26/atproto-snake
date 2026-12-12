@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="Snake for AT Protocol" width="160">
+</p>
+
 # Snake for AT Protocol
 
 Snake game built with SvelteKit, auth via AT Protocol.
